@@ -16,7 +16,7 @@ This is the next iteration of the frame, including the header and payload width.
 
 ![Frame v2.0](http://i.imgur.com/zFUCASZ.png)
 
-The version 2.0 header includes the following fields:
+The [version 2.0 header](http://imgur.com/zFUCASZ) includes the following fields:
 
 *    5 bit "Total Frames" field:   allows for a total of 32 frames per packet (256 char or 3840 bits for payload)
 *    5 bit "Current Frame" field:  indicates the order of the frame in the packet
