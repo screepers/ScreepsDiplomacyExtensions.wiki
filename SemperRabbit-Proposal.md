@@ -14,7 +14,7 @@ This iteration of frame format was deprecated after an additional 3 hours of tho
 
 This is the next iteration of the frame, including the header and payload width. Again, each character is assumed to be 15 bits.
 
-![Frame v2.0](http://imgur.com/zFUCASZ)
+![Frame v2.0](http://i.imgur.com/zFUCASZ.png)
 
 The version 2.0 header includes the following fields:
 *5 bit "Total Frames" field:   allows for a total of 32 frames per packet (256 char or 3840 bits for payload)
