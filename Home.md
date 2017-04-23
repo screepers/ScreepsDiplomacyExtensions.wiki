@@ -1,4 +1,4 @@
-Welcome to the ScreepsDiplomacyExtensions wiki!
+### Welcome to the ScreepsDiplomacyExtensions wiki!
 
 This is a brand new project. It needs some cleanup and content!
 
@@ -11,3 +11,8 @@ Rules interpretation by karlthepagan "TL;DR you can do anything you want if you 
 The intent is to provide a protocol for layer 2 of the OSI model to support multiple layer 1 means of communication including terminal messages and ```creep.say```.
 
 It will use the the [diplomacy module](https://github.com/ButAds/ScreepsDiplomacy) for encapsulating the messages.
+
+# Important Pages
+
+[[Protocol Proposals]]  
+[[Diplomacy Use Cases]]  
